@@ -1,0 +1,381 @@
+{
+    "inputs": {
+        "Pressure Altitude [m]": {
+            "name": "pressure_altitude",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "ISA+Delta [K]": {
+            "name": "Delta_T_ISA",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "EAS [m/s]": {
+            "name": "airspeed",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "PU Angle [deg]": {
+            "name": "flap_angle",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "Engine RPM": {
+            "name": "rpm",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "AOA [deg]": {
+            "name": "aoa",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "AOS [deg]": {
+            "name": "aos",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        }
+    },
+    "outputs": {
+        "RunID": {
+            "name": "RunID",
+            "type": "string",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Tstd_x [N]": {
+            "name": "thrust_x",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Tstd_y [N]": {
+            "name": "thrust_y",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Tstd_z [N]": {
+            "name": "thrust_z",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Mass_Flow [kg/s]": {
+            "name": "massflow",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Cmu": {
+            "name": "cmu",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Shaft_Power [W]": {
+            "name": "Shaft Power",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Torque_Total [N.m]": {
+            "name": "torque",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Isentropic_Efficiency_52 [%]": {
+            "name": "eff25",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Reduced Massflow Rate [kg.K^(1/2)/s/Pa]": {
+            "name": "massflow_red",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TPR": {
+            "name": "TPR",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalPressure_Stage2 [Pa]": {
+            "name": "Ptot Stage 2",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalPressure_Stage3 [Pa]": {
+            "name": "Ptot Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalPressure_Stage5 [Pa]": {
+            "name": "Ptot Stage 5",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalPressure_Stage6 [Pa]": {
+            "name": "Ptot Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalTemperature_Stage2 [K]": {
+            "name": "Ttot Stage 2",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalTemperature_Stage3 [K]": {
+            "name": "Ttot Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalTemperature_Stage5 [K]": {
+            "name": "Ttot Stage 5",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalTemperature_Stage6 [K]": {
+            "name": "Ttot Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Temperature_Stage2 [K]": {
+            "name": "T Stage 2",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Temperature_Stage3 [K]": {
+            "name": "T Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Temperature_Stage5 [K]": {
+            "name": "T Stage 5",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Temperature_Stage6 [K]": {
+            "name": "T Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "StaticPressure_Stage2 [Pa]": {
+            "name": "P Stage 2",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "StaticPressure_Stage3 [Pa]": {
+            "name": "P Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "StaticPressure_Stage5 [Pa]": {
+            "name": "P Stage 5",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "StaticPressure_Stage6 [Pa]": {
+            "name": "P Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Fx_blade [N]": {
+            "name": "Fx Blade",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Fy_blade [N]": {
+            "name": "Fy Blade",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Fz_blade [N]": {
+            "name": "Fz Blade",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

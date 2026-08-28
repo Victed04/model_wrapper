@@ -1,0 +1,1061 @@
+{
+    "inputs": {
+        "flap_internal_aero_values_in.theta_dot_rotor_UNIT_rad_d_s": {
+            "name": "rpm",
+            "type": "float",
+            "length": 30,
+            "conversion": "rpm_to_rads",
+            "gui_settings": {
+                "type": "field",
+                "default": 12000,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.equivalent_airspeed_UNIT_m_d_s": {
+            "name": "airspeed",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 63.3,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.pressure_altitude_UNIT_m": {
+            "name": "pressure_altitude",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 3048,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.delta_T_ISA_UNIT_K": {
+            "name": "Delta_T_ISA",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.VAN_angle_UNIT_rad": {
+            "name": "van_angle",
+            "type": "float",
+            "length": 30,
+            "conversion": "deg_to_rad",
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.mass_UNIT_kg": {
+            "name": "mtow",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 3175,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_values_in.theta_dot_rotor_cmd_UNIT_rad_d_s": {
+            "name": "rpm_command",
+            "type": "float",
+            "length": 30,
+            "conversion": "rpm_to_rads",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.g_UNIT_m_d_s2": {
+            "name": "g",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 9.81,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_instantaneous_engine_failure": {
+            "name": "enable_instantaneous_engine_failure",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_thrust_override": {
+            "name": "enable_thrust_override",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_integration_effects.enable_ground_effects": {
+            "name": "enable_ground_effects",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_integration_effects.enable_installation_effects": {
+            "name": "enable_installation_effects",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_integration_effects.enable_oei_effects": {
+            "name": "enable_oei_effects",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_installation_effects": {
+            "name": "enable_installation_effects",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_oei_effects": {
+            "name": "enable_oei_effects",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_events_in.enable_engine_shutdown": {
+            "name": "enable_engine_shutdown",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_injections.injection_field": {
+            "name": "injection_field",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_parameters.malfunctions.malfunction.malfunction_code": {
+            "name": "malfunction_code",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 17,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_parameters.malfunctions.malfunction.malfunction_enable": {
+            "name": "enable_malfunction",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "toggle",
+                "default": false,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_parameters.malfunctions.custom_engine_health": {
+            "name": "custom_engine_health",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_parameters.malfunctions.custom_thrust_multiplier": {
+            "name": "custom_thrust_multiplier",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 1,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_parameters.degradation_effect_UNIT_none": {
+            "name": "degradation_effect",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_parameters.isa_delta_T_measurement_uncertainty_UNIT_K": {
+            "name": "Delta_T_ISA_uncertainty",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_parameters.eas_measurement_uncertainty_UNIT_m_d_s": {
+            "name": "airspeed_uncertainty",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_ic.ic1": {
+            "name": "ic1",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": false
+            }
+        },
+        "flap_internal_aero_values_in.flap_angle_UNIT_deg": {
+            "name": "flap_angle",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.global_AoA_UNIT_deg": {
+            "name": "aoa",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.global_AoS_UNIT_deg": {
+            "name": "aos",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.pitch_UNIT_deg": {
+            "name": "pitch",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.roll_UNIT_deg": {
+            "name": "roll",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.aircraft_cg_dist_from_ground_UNIT_m": {
+            "name": "cg_dist_from_ground",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "flap_internal_aero_values_in.rho_air_UNIT_kg_d_m3": {
+            "name": "rho",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        }
+
+    },
+    "outputs": {
+        "u.load_torque_UNIT_Nm": {
+            "name": "torque",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.thrust_std_UNIT_N": {
+            "name": "thrust",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.mass_flow_rate_UNIT_kg_d_s": {
+            "name": "massflow",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.V_total_st3_UNIT_m_d_s": {
+            "name": "v_3",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.T_static_st3_UNIT_K": {
+            "name": "T_3",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.p_static_st3_UNIT_Pa": {
+            "name": "p_3",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.engine_health_UNIT_none": {
+            "name": "engine_health",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.engine_windmilling_speed_UNIT_rpm": {
+            "name": "windmilling_speed",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.bearing_force_fraction": {
+            "name": "bearing_force_fraction",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.nozzle_exit_vel_UNIT_m_d_s": {
+            "name": "nozzle_exit_velocity",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.T_UNIT_K": {
+            "name": "T",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.max_commandable_rpm_nominal": {
+            "name": "max_commandable_rpm_nominal",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u.max_commandable_rpm_with_uncertainty": {
+            "name": "max_commandable_rpm_with_uncertainty",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.valid_point_UNIT_none": {
+            "name": "valid_point",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.diverged_point": {
+            "name": "diverged_point",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.extrapolated_point": {
+            "name": "extrapolated_point",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.close_to_stall_UNIT_none": {
+            "name": "close_to_stall",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.ideal_thrust_delta_limit_crossed_UNIT_none": {
+            "name": "ideal_thrust_delta_limit_crossed",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.eas_envelope_violated_UNIT_none": {
+            "name": "eas_envelope_violated",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.monotony_flag": {
+            "name": "monotony_flag",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.enable_instantaneous_engine_failure": {
+            "name": "enable_instantaneous_engine_failure",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.thrust_limit_violated_UNIT_none": {
+            "name": "thrust_limit_violated",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.blade_tip_supersonic_UNIT_none": {
+            "name": "blade_tip_supersonic",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_j.rpm_cmd_within_FCL_limits": {
+            "name": "rpm_cmd_within_FCL_limits",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.aero_shaft_power_UNIT_W": {
+            "name": "Shaft Power",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.stall_margin_percentage_UNIT_none": {
+            "name": "stall_margin",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_nominal_UNIT_N": {
+            "name": "thrust_nominal",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.T_d_W_nominal_UNIT_none": {
+            "name": "TW_nominal",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.T_d_W_UNIT_none": {
+            "name": "TW",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_indicative_UNIT_N": {
+            "name": "thrust_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.mass_flow_rate_indicative_UNIT_kg_d_s": {
+            "name": "mass_flow_rate_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.load_torque_indicative_UNIT_Nm": {
+            "name": "load_torque_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.st3_velocity_indicative_UNIT_m_d_s": {
+            "name": "st3_velocity_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.T_static_st3_indicative_UNIT_K": {
+            "name": "T_static_st3_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.p_static_st3_indicative_UNIT_Pa": {
+            "name": "p_static_st3_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.stall_margin_percentage_indicative_UNIT_none": {
+            "name": "stall_margin_percentage_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.diverged_point_indicative_UNIT_none": {
+            "name": "diverged_point_indicative",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.filled_point_indicative_UNIT_none": {
+            "name": "filled_point_indicative",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.close_to_stall_indicative_UNIT_none": {
+            "name": "close_to_stall_indicative",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_ground_eff_UNIT_N": {
+            "name": "thrust_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.mass_flow_rate_ground_eff_UNIT_kg_d_s": {
+            "name": "mass_flow_rate_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.load_torque_ground_eff_UNIT_Nm": {
+            "name": "load_torque_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.mass_flow_rate_wind_pos_eff_UNIT_kg_d_s": {
+            "name": "mass_flow_rate_wind_pos_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.load_torque_wind_pos_eff_UNIT_Nm": {
+            "name": "load_torque_wind_pos_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.diverged_point_UNIT_none": {
+            "name": "diverged_point",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.filled_point_UNIT_none": {
+            "name": "filled_point",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_mult_integrated_UNIT_none": {
+            "name": "thrust_mult_integrated",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.mass_flow_rate_mult_integrated_UNIT_none": {
+            "name": "mass_flow_rate_mult_integrated",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }, 
+        "u_f.load_torque_mult_integrated_UNIT_none": {
+            "name": "load_torque_mult_integrated",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_mult_ground_eff_UNIT_none": {
+            "name": "thrust_mult_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.mass_flow_rate_mult_ground_eff_UNIT_none": {
+            "name": "mass_flow_rate_mult_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.load_torque_mult_ground_eff_UNIT_none": {
+            "name": "load_torque_mult_ground_eff",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.ideal_thrust_delta_indicative_UNIT_none": {
+            "name": "ideal_thrust_delta_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.ideal_thrust_delta_integrated_UNIT_none": {
+            "name": "ideal_thrust_delta_integrated",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.adv_ratio_UNIT_none": {
+            "name": "adv_ratio",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.threshold_adv_ratio_headwind_UNIT_none": {
+            "name": "threshold_adv_ratio_headwind",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.threshold_adv_ratio_tailwind_UNIT_none": {
+            "name": "threshold_adv_ratio_tailwind",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_LC": {
+            "name": "thrust_LC",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_RC": {
+            "name": "thrust_RC",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_LW": {
+            "name": "thrust_LW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.thrust_RW": {
+            "name": "thrust_RW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.flow_angle_hw_UNIT_deg": {
+            "name": "flow_angle_hw",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.flow_angle_tw_UNIT_deg": {
+            "name": "flow_angle_tw",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.blade_tip_mach_indicative_UNIT_none": {
+            "name": "blade_tip_mach_indicative",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.blade_tip_mach_integrated_UNIT_none": {
+            "name": "blade_tip_mach_integrated",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.load_torque_UNIT_Nm": {
+            "name": "load_torque_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.thrust_std_UNIT_N": {
+            "name": "thrust_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.mass_flow_rate_UNIT_kg_d_s": {
+            "name": "mass_flow_rate_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.V_total_st3_UNIT_m_d_s": {
+            "name": "V_total_st3_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.p_static_st3_UNIT_Pa": {
+            "name": "p_static_st3_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.T_static_st3_UNIT_K": {
+            "name": "T_static_st3_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.diverged_point_UNIT_none": {
+            "name": "diverged_point_bellmouth_config",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.filled_point_UNIT_none": {
+            "name": "filled_point_bellmouth_config",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.stall_margin_percentage_UNIT_none": {
+            "name": "stall_margin_percentage_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.close_to_stall_UNIT_none": {
+            "name": "close_to_stall_bellmouth_config",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.valid_point_UNIT_none": {
+            "name": "valid_point_bellmouth_config",
+            "type": "bool",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.ideal_thrust_delta_UNIT_none": {
+            "name": "ideal_thrust_delta_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "u_f.bellmouth_config_performance.blade_tip_mach_UNIT_none": {
+            "name": "blade_tip_mach_bellmouth_config",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

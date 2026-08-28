@@ -1,0 +1,279 @@
+{
+    "inputs": {
+        "delta_t_in_s": {
+            "name": "delta_t_in_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "power_in_W": {
+            "name": "power_in_W",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "ambient_temperature_in_K": {
+            "name": "ambient_temperature_in_K",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "Bat_fail_status": {
+            "name": "Bat_fail_status",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "Flight_Phase": {
+            "name": "Flight_Phase",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "Ground_trigger": {
+            "name": "Ground_trigger",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "initial_state_of_charge": {
+            "name": "initial_state_of_charge",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "initial_cell_temperature_in_kelvi": {
+            "name": "initial_cell_temperature_in_kelvi",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "initial_BB_temperature": {
+            "name": "initial_BB_temperature",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "initial_Jumper_temperature": {
+            "name": "initial_Jumper_temperature",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "SoH_Q": {
+            "name": "SoH_Q",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "SoH_I": {
+            "name": "SoH_I",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "num_new_packs": {
+            "name": "num_new_packs",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "cell": {
+            "name": "cell",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "cooling_enabled": {
+            "name": "cooling_enabled",
+            "type": "int",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        }
+    },
+    "outputs": {
+        "Votlage_in_V": {
+            "name": "Votlage_in_V",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "state_of_charge": {
+            "name": "state_of_charge",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "cell_temperature_in_degC": {
+            "name": "cell_temperature_in_degC",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Pack_Voltage_in_V": {
+            "name": "Pack_Voltage_in_V",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Pack_current_in_A": {
+            "name": "Pack_current_in_A",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "bat_electrical_power_in_kW": {
+            "name": "bat_electrical_power_in_kW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "bat_heat_loss_in_kW": {
+            "name": "bat_heat_loss_in_kW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "bat_total_power_in_kW": {
+            "name": "bat_total_power_in_kW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "bat_elec_energy_consumed_in_kWh": {
+            "name": "bat_elec_energy_consumed_in_kWh",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "bat_total_heat_losses_in_kWh": {
+            "name": "bat_total_heat_losses_in_kWh",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "SoE": {
+            "name": "SoE",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "cell_type": {
+            "name": "cell_type",
+            "type": "str",
+            "length": 256,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

@@ -1,0 +1,115 @@
+{
+    "inputs": {
+        "pressure_target": {
+            "name": "pressure_altitude",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 3048,
+                "sweep": true
+            }
+        },
+        "deltaISA_target": {
+            "name": "Delta_T_ISA",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "eas": {
+            "name": "airspeed",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 63.3,
+                "sweep": true
+            }
+        },
+        "delta_van": {
+            "name": "van_angle",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "rpm": {
+            "name": "rpm",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": 12000,
+                "sweep": true
+            }
+        }
+    },
+    "outputs": {
+        "rpm_out": {
+            "name": "rpm_out",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "tstd": {
+            "name": "thrust",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "mfr": {
+            "name": "massflow",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "ttot5": {
+            "name": "Ttot_5",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "power": {
+            "name": "Shaft Power",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "eff25": {
+            "name": "eff25",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

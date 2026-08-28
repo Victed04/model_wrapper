@@ -1,0 +1,51 @@
+# Main code
+recursive-include model_wrapper/helpers/ *
+recursive-include model_wrapper/models/engine_deck/ *
+recursive-include model_wrapper/models/flap_internal_aero/ *
+recursive-include model_wrapper/models/flap_internal_aero_lilipace/ *
+recursive-include model_wrapper/models/flap_aero/ *
+recursive-include model_wrapper/models/vam/ *
+recursive-include model_wrapper/models/lilipace_eps/ *
+recursive-include model_wrapper/models/soc/ *
+recursive-include model_wrapper/data/wffp/ *
+recursive-include model_wrapper/data/flap_deck/ *
+recursive-include model_wrapper/data/fbfp/ *
+include model_wrapper/static/downloads/matlab/flap_aero/generate_code.m
+include model_wrapper/static/downloads/matlab/flap_aero/upload_code.m
+include model_wrapper/static/downloads/matlab/flap_internal_aero/generate_code.m
+include model_wrapper/static/downloads/matlab/flap_internal_aero/upload_code.m
+include model_wrapper/static/downloads/matlab/flap_internal_aero_lilipace/generate_code.m
+include model_wrapper/static/downloads/matlab/flap_internal_aero_lilipace/generate_code.m
+include model_wrapper/static/downloads/matlab/lilipace_eps/generate_code.m
+include model_wrapper/static/downloads/matlab/lilipace_eps/upload_code.m
+include model_wrapper/static/downloads/matlab/lilipace_eps/add_or_delete_param_and_state_writers_LILIPACE_test.m
+include model_wrapper/known_hosts
+include tests/bdd_mission.xlsx
+include tests/flightpath_lilipace.csv
+
+# Top level files
+include example.py
+include example2.py
+include example3.py
+include example4.py
+include example5.py
+include example6.py
+include example7.py
+include example8.py
+include example9.py
+include run_model_verification.py
+include increment_version.py
+
+# Excludes
+prune */__pycache__
+global-exclude *.pyc
+prune model_wrapper/models/engine_deck/model_src*
+prune model_wrapper/models/flap_internal_aero/model_src*
+prune model_wrapper/models/flap_internal_aero_lilipace/model_src*
+prune model_wrapper/models/flap_aero/model_src*
+prune model_wrapper/models/vam/model_src*
+prune model_wrapper/models/lilipace_eps/model_src*
+prune model_wrapper/models/soc/model_src*
+prune model_wrapper/data/wffp/data_src*
+prune model_wrapper/data/flap_deck/data_src*
+prune model_wrapper/data/fbfp/data_src*

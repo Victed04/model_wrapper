@@ -1,0 +1,26 @@
+{
+    "inputs": {
+        "U": {
+            "name": "U",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        }
+    },
+    "outputs": {
+        "SoC": {
+            "name": "SoC",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

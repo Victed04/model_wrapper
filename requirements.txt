@@ -1,0 +1,14 @@
+numpy
+scipy
+pyarrow
+pandas
+urllib3==1.26.6
+requests
+clang==5
+matplotlib
+plotly
+paramiko
+openpyxl
+tqdm
+kaleido
+pytest

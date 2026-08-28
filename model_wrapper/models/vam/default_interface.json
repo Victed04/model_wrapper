@@ -1,0 +1,3304 @@
+{
+    "inputs": {
+        "area_fan": {
+            "name": "area_fan",
+            "type": "float",
+            "length": 1,
+            "conversion": "None"
+        },
+        "airspeed": {
+            "name": "airspeed",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "cmu": {
+            "name": "cmu",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.V_rel_air_UNIT_m_d_s": {
+            "name": "V_rel",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.rho_UNIT_kg_d_m3": {
+            "name": "rho",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.servo_position_UNIT_deg": {
+            "name": "flap_angle",
+            "type": "float",
+            "length": 16,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.mass_flow_rate_UNIT_kg_d_s": {
+            "name": "mfr",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.alpha_UNIT_deg": {
+            "name": "aoa",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.beta_UNIT_deg": {
+            "name": "aos",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.w_UNIT_deg_d_s": {
+            "name": "VAM_values_in.w_UNIT_deg_d_s",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.CG_UNIT_m": {
+            "name": "cg",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.gust_Vx_UNIT_m_d_s": {
+            "name": "VAM_values_in.gust_Vx_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.gust_Vy_UNIT_m_d_s": {
+            "name": "VAM_values_in.gust_Vy_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.gust_Vz_UNIT_m_d_s": {
+            "name": "VAM_values_in.gust_Vz_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.gust_length_UNIT_m": {
+            "name": "VAM_values_in.gust_length_UNIT_m",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_values_in.enable_touchdown_UNIT_none": {
+            "name": "VAM_values_in.enable_touchdown_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_unsteady": {
+            "name": "VAM_events_in.Disable_unsteady",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_interflap": {
+            "name": "VAM_events_in.Disable_interflap",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_intercomponent": {
+            "name": "VAM_events_in.Disable_intercomponent",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_flow_transition": {
+            "name": "VAM_events_in.Disable_flow_transition",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_intercomponent_correction": {
+            "name": "VAM_events_in.Disable_intercomponent_correction",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_damping": {
+            "name": "VAM_events_in.Disable_damping",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.enable_flow_state_restore": {
+            "name": "VAM_events_in.enable_flow_state_restore",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.enable_VAM_testing": {
+            "name": "VAM_events_in.enable_VAM_testing",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_nonuniform_flap_correction": {
+            "name": "VAM_events_in.Disable_nonuniform_flap_correction",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.enable_WOW": {
+            "name": "VAM_events_in.enable_WOW",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_events_in.Disable_canard_correction": {
+            "name": "VAM_events_in.Disable_canard_correction",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_injections.injection_in": {
+            "name": "VAM_injections.injection_in",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.global_corrections.K_CFx_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.global_corrections.K_CFx_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.global_corrections.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.global_corrections.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.fuselage_corrections.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.fuselage_corrections.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.fuselage_corrections.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.fuselage_corrections.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.fuselage_corrections.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.fuselage_corrections.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 36,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.fuselage_corrections.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.fuselage_corrections.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 36,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 18,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.landing_gear_corrections.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 18,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 78,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 78,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_df_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_df_transition_up_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_df_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_df_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.df0_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.df0_transition_up_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.df0_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.df0_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_alpha_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_alpha_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.alpha_dw0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.alpha_dw0_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_beta_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.K_beta_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.beta_dw0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_LH.beta_dw0_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 78,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 78,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_df_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_df_transition_up_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_df_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_df_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.df0_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.df0_transition_up_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.df0_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.df0_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_alpha_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_alpha_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.alpha_dw0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.alpha_dw0_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_beta_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.K_beta_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.beta_dw0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.canard_corrections_RH.beta_dw0_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 150,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 150,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_df_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_df_transition_up_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_df_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.K_df_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.df0_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.df0_transition_up_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.df0_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_LH.df0_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_CF_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_CF_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.dCF0_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.dCF0_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_CF_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_CF_stations_UNIT_none",
+            "type": "float",
+            "length": 150,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.dCF0_stations_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.dCF0_stations_UNIT_none",
+            "type": "float",
+            "length": 150,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_df_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_df_transition_up_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_df_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.K_df_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.df0_transition_up_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.df0_transition_up_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.df0_transition_dw_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.wing_corrections_RH.df0_transition_dw_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.damping_corrections.K_C_wr_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.damping_corrections.K_C_wr_UNIT_none",
+            "type": "float",
+            "length": 18,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_parameters.VAM_aero_corrections.damping_corrections.dC_wr_UNIT_none": {
+            "name": "VAM_parameters.VAM_aero_corrections.damping_corrections.dC_wr_UNIT_none",
+            "type": "float",
+            "length": 18,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        },
+        "VAM_ic.ic_flow_state_UNIT_none": {
+            "name": "VAM_ic.ic_flow_state_UNIT_none",
+            "type": "float",
+            "length": 16,
+            "conversion": "None",
+            "gui_settings": {
+                "type": "field",
+                "default": null,
+                "sweep": true
+            }
+        }
+    },
+    "outputs": {
+        "VAM_values_out.F_Aero_UNIT_N": {
+            "name": "VAM_values_out.F_Aero_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.M_Aero_UNIT_Nm": {
+            "name": "VAM_values_out.M_Aero_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.C_mu_ind_UNIT_none": {
+            "name": "VAM_values_out.C_mu_ind_UNIT_none",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_C_RH_UNIT_Nm": {
+            "name": "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_C_RH_UNIT_Nm",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_C_LH_Unit_Nm": {
+            "name": "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_C_LH_Unit_Nm",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_W_RH_UNIT_Nm": {
+            "name": "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_W_RH_UNIT_Nm",
+            "type": "float",
+            "length": 9,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_W_LH_UNIT_Nm": {
+            "name": "VAM_values_out.Flap_hinge_moment_bus.flap_local_My_W_LH_UNIT_Nm",
+            "type": "float",
+            "length": 9,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.Canard_RH": {
+            "name": "VAM_events_out.breakpoint_violations.Canard_RH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.Wing_RH": {
+            "name": "VAM_events_out.breakpoint_violations.Wing_RH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.Canard_LH": {
+            "name": "VAM_events_out.breakpoint_violations.Canard_LH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.Wing_LH": {
+            "name": "VAM_events_out.breakpoint_violations.Wing_LH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.fuselage": {
+            "name": "VAM_events_out.breakpoint_violations.fuselage",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.landing_gear": {
+            "name": "VAM_events_out.breakpoint_violations.landing_gear",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.breakpoint_violations.hover": {
+            "name": "VAM_events_out.breakpoint_violations.hover",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.Canard_RH": {
+            "name": "VAM_events_out.CFD_extrapolation.Canard_RH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.Wing_RH": {
+            "name": "VAM_events_out.CFD_extrapolation.Wing_RH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.Canard_LH": {
+            "name": "VAM_events_out.CFD_extrapolation.Canard_LH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.Wing_LH": {
+            "name": "VAM_events_out.CFD_extrapolation.Wing_LH",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.fuselage": {
+            "name": "VAM_events_out.CFD_extrapolation.fuselage",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.landing_gear": {
+            "name": "VAM_events_out.CFD_extrapolation.landing_gear",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_events_out.CFD_extrapolation.hover": {
+            "name": "VAM_events_out.CFD_extrapolation.hover",
+            "type": "bool",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_F_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_F_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_LG_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_LG_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_CL_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_CL_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_CR_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_CR_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_WL_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_WL_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_WR_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_WR_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Forces_damping_UNIT_N": {
+            "name": "VAM_log.Forces_Moments_aero_log.Forces_damping_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_F_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_F_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_LG_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_LG_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_CL_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_CL_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_CR_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_CR_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_WL_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_WL_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_WR_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_WR_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Forces_Moments_aero_log.Moments_damping_UNIT_Nm": {
+            "name": "VAM_log.Forces_Moments_aero_log.Moments_damping_UNIT_Nm",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_ac_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_ac_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_LH_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_Fuselage_RH_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LG_LH_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_LH_RH_UNIT_None.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CL_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CL_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_CR_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_CR_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WL_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WL_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_x_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_x_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_z_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_z_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_D_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_D_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_Y_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_Y_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_L_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_L_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_Mx_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_Mx_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_My_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_My_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.C_WR_UNIT_none.C_Mz_surface_UNIT_none": {
+            "name": "VAM_log.C_aero_log.C_WR_UNIT_none.C_Mz_surface_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.Coeff_damping_UNIT_none": {
+            "name": "VAM_log.C_aero_log.Coeff_damping_UNIT_none",
+            "type": "float",
+            "length": 18,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.C_aero_log.CD_excrescence_UNIT_none": {
+            "name": "VAM_log.C_aero_log.CD_excrescence_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Fuselage_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Fuselage_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Fuselage_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.X_section_UNIT_N": {
+            "name": "VAM_log.Components_log.Fuselage_log.X_section_UNIT_N",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Y_section_UNIT_N": {
+            "name": "VAM_log.Components_log.Fuselage_log.Y_section_UNIT_N",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Z_section_UNIT_N": {
+            "name": "VAM_log.Components_log.Fuselage_log.Z_section_UNIT_N",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Fuselage_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Fuselage_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Fuselage_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Fuselage_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Fuselage_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.Fuselage_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Fuselage_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Fuselage_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 6,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.LG_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.LG_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.LG_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.X_section_UNIT_N": {
+            "name": "VAM_log.Components_log.LG_log.X_section_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Y_section_UNIT_N": {
+            "name": "VAM_log.Components_log.LG_log.Y_section_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Z_section_UNIT_N": {
+            "name": "VAM_log.Components_log.LG_log.Z_section_UNIT_N",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.LG_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.LG_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.LG_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.LG_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.LG_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.LG_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.LG_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.LG_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 3,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_LH_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_X_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_X_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Y_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Y_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Z_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Z_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.df_transition_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_LH_log.df_transition_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.flow_attached_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.flow_attached_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_LH_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_LH_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_LH_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_LH_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_LH_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_RH_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_X_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_X_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Y_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Y_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Z_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Z_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.df_transition_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_RH_log.df_transition_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.flow_attached_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.flow_attached_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_RH_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_RH_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.Canard_RH_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_RH_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_RH_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 13,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_LH_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_X_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_X_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Y_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Y_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Z_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Z_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.df_transition_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_LH_log.df_transition_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.flow_attached_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.flow_attached_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_LH_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_LH_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_LH_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_LH_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_LH_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Alpha_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Beta_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.V_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_RH_log.V_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.CD_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.CD_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.CY_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.CY_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.CL_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.CL_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Mx0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Mx0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_My0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_My0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Mz0_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Mz0_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_X_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_X_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Y_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Y_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Z_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Z_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Mx_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Mx_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_My_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_My_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.C_Mz_section_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.C_Mz_section_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Circulation_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Circulation_UNIT_m_d_s",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.df_transition_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_RH_log.df_transition_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.flow_attached_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.flow_attached_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Ug_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Ug_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Vg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Vg_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.Wg_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Wing_RH_log.Wg_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.d_f_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_RH_log.d_f_c_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.c_mu_c_UNIT_none": {
+            "name": "VAM_log.Components_log.Wing_RH_log.c_mu_c_UNIT_none",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Wing_RH_log.mfr_c_UNIT_deg": {
+            "name": "VAM_log.Components_log.Wing_RH_log.mfr_c_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_LH_log.alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_wake_LH_log.alpha_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_LH_log.beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_wake_LH_log.beta_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_LH_log.Vz_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_wake_LH_log.Vz_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_LH_log.Vy_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_wake_LH_log.Vy_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_RH_log.alpha_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_wake_RH_log.alpha_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_RH_log.beta_UNIT_deg": {
+            "name": "VAM_log.Components_log.Canard_wake_RH_log.beta_UNIT_deg",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_RH_log.Vz_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_wake_RH_log.Vz_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Components_log.Canard_wake_RH_log.Vy_UNIT_m_d_s": {
+            "name": "VAM_log.Components_log.Canard_wake_RH_log.Vy_UNIT_m_d_s",
+            "type": "float",
+            "length": 25,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.percent_nom_model_UNIT_none": {
+            "name": "VAM_log.percent_nom_model_UNIT_none",
+            "type": "float",
+            "length": 1,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "VAM_log.Cmu_ind_aero_log": {
+            "name": "VAM_log.Cmu_ind_aero_log",
+            "type": "float",
+            "length": 30,
+            "conversion": "None",
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}

@@ -1,0 +1,366 @@
+{
+    "inputs": {
+        "Pressure_Altitude__m": {
+            "name": "pressure_altitude",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "ISA_Delta__K": {
+            "name": "Delta_T_ISA",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "EAS__m_s": {
+            "name": "airspeed",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "delta_flap__deg": {
+            "name": "flap_angle",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "RPM__rev_min": {
+            "name": "rpm",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 100.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "AOA__deg": {
+            "name": "aoa",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "AOS__deg": {
+            "name": "aos",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "absolute": 5.0,
+                "relative": 0.1
+            },
+            "gui_settings": {
+                "type": "field",
+                "default": 0,
+                "sweep": true
+            }
+        },
+        "BDC_flag": {
+            "name": "BDC_flag",
+            "type": "bool",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "value": "any"
+            },
+            "gui_settings": {
+                "type": "dropdown",
+                "default": "any",
+                "options": [
+                    "true",
+                    "false",
+                    "any"
+                ],
+                "sweep": false
+            }
+        },
+        "Filled_flag": {
+            "name": "Filled_flag",
+            "type": "bool",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "value": "any"
+            },
+            "gui_settings": {
+                "type": "dropdown",
+                "default": "any",
+                "options": [
+                    "true",
+                    "false",
+                    "any"
+                ],
+                "sweep": false
+            }
+        },
+        "Aerodynamic_Limits": {
+            "name": "Aerodynamic_Limits",
+            "type": "bool",
+            "length": 1,
+            "conversion": null,
+            "filter": {
+                "value": "any"
+            },
+            "gui_settings": {
+                "type": "dropdown",
+                "default": "any",
+                "options": [
+                    "true",
+                    "false",
+                    "any"
+                ],
+                "sweep": false
+            }
+        }
+    },
+    "outputs": {
+        "Standard_Thrust__N": {
+            "name": "thrust",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Mass_Flow__kg_s": {
+            "name": "massflow",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "ND_mfr": {
+            "name": "cmu",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Shaft_Power__W": {
+            "name": "Shaft Power",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Torque__Nm": {
+            "name": "torque",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "IsentropicEfficiency25": {
+            "name": "eff25",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "TotalPressureRatio": {
+            "name": "TPR",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Ptot_St3__Pa": {
+            "name": "Ptot Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Ttot_St3__K": {
+            "name": "Ttot Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Ttot_St5__K": {
+            "name": "Ttot Stage 5",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Tsta_St3__K": {
+            "name": "T Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Psta_St3__Pa": {
+            "name": "P Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Vmag_St3__m_s": {
+            "name": "V Stage 3",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Stall_Margin___": {
+            "name": "stall_margin",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Intake_TPR": {
+            "name": "TPR Intake",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Nozzle_TPR": {
+            "name": "TPR Nozzle",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "P6_Gauge_Pressure__Pa": {
+            "name": "P Gauge Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Effective_Sigma_St6__": {
+            "name": "Sigma Stage 6",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "ideal_Standard_Thrust__N": {
+            "name": "Ideal Thrust",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "ideal_thrust_delta": {
+            "name": "Ideal Thrust Delta",
+            "type": "float",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Diverged": {
+            "name": "Diverged",
+            "type": "bool",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        },
+        "Divergence_cause": {
+            "name": "Divergence Cause",
+            "type": "string",
+            "length": 1,
+            "conversion": null,
+            "gui_settings": {
+                "enable": true
+            }
+        }
+    }
+}
